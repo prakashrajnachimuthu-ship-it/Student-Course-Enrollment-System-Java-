@@ -1,0 +1,66 @@
+Student Course Enrollment System (Java)
+Project Overview
+
+The Student Course Enrollment System is a Java-based application that demonstrates the use of Object-Oriented Programming (OOP) concepts and data structures to manage student enrollments efficiently.
+
+This system allows students to enroll in courses, ensures capacity constraints, and maintains relationships between students and courses.
+
+Features
+Add and manage students
+Add and manage courses
+Enroll students in courses
+Prevent over-enrollment (capacity check)
+View enrolled courses for each student
+View students enrolled in each course
+🛠️ Technologies Used
+Java (JDK 8 or above)
+VS Code
+Data Structures:
+ArrayList
+HashMap
+Project Structure
+Student-Course-Enrollment-System/
+│
+├── Student.java
+├── Course.java
+├── EnrollmentSystem.java
+├── Main.java
+└── README.md
+ Concepts Used
+Classes & Objects
+Encapsulation
+Collections Framework (ArrayList, HashMap)
+Real-world system modeling
+ How It Works
+Algorithm / Steps
+Create a Student class with:
+ID, Name, Enrolled Courses
+Create a Course class with:
+Course ID, Name, Capacity
+Store students and courses using HashMap
+Use ArrayList to maintain relationships
+Add students and courses
+Check course capacity before enrollment
+Enroll student if seats are available
+Otherwise display "Course Full"
+Display enrollment details
+Result
+
+The system successfully:
+
+Manages student-course relationships
+Enforces course capacity limits
+Demonstrates efficient data handling using Java collections
+ Conclusion
+
+This project highlights how OOP principles and data structures can be combined to build a real-world application. It strengthens understanding of:
+
+System design
+Data organization
+Java programming fundamentals
+
+Future Enhancements
+GUI using JavaFX or Swing
+Database integration (MySQL)
+Course drop functionality
+User authentication system
